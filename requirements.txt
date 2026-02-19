@@ -1,0 +1,16 @@
+langchain
+langchain-community
+langchain-openai
+langchain-text-splitters
+langchain-huggingface
+langchain-chroma
+
+python-dotenv
+ipykernel
+pypdf
+Beautifulsoup4
+browserbase
+
+sentence-transformers
+faiss-cpu
+streamlit
